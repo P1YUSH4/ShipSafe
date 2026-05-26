@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+dist
+coverage
+*.log
+.DS_Store
+.env
+.env.local
+.vercel
+next-env.d.ts
+
+# Demo target with intentionally leaked secrets — not tracked to keep GitHub
+# secret scanning quiet. Recreate locally from docs/ to run `npm run demo:serve`.
+demo-targets/leaky-app/index.html
